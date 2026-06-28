@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "tF2nMEG+EvU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Corelink\\Documents\\Deberes VS\\Semana7_Tarea1_WinForms_Estilo2\\Clima Puyo Operaciones.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Corelink\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Corelink\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\Corelink\\.nuget\\packages\\mysqlconnector\\2.6.1\\mysqlconnector.2.6.1.nupkg.sha512"
+  ],
+  "logs": []
+}

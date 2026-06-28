@@ -1,0 +1,75 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon />
+    <RootNamespace>MonitoreoAmbiental.WinForms</RootNamespace>
+    <AssemblyName>ClimaPuyoOperaciones</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="Forms\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Forms\MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="Forms\UserEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\UserEditorForm.Designer.cs">
+      <DependentUpon>UserEditorForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Forms\UserEditorForm.resx">
+      <DependentUpon>UserEditorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="Forms\DeviceEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\DeviceEditorForm.Designer.cs">
+      <DependentUpon>DeviceEditorForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Forms\DeviceEditorForm.resx">
+      <DependentUpon>DeviceEditorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="Forms\MeasurementEditorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\MeasurementEditorForm.Designer.cs">
+      <DependentUpon>MeasurementEditorForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="Forms\MeasurementEditorForm.resx">
+      <DependentUpon>MeasurementEditorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="Forms\AuditForm.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\AuditForm.Designer.cs"><DependentUpon>AuditForm.cs</DependentUpon></Compile>
+    <EmbeddedResource Update="Forms\AuditForm.resx"><DependentUpon>AuditForm.cs</DependentUpon></EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MySqlConnector" Version="2.6.1" />
+  </ItemGroup>
+
+</Project>

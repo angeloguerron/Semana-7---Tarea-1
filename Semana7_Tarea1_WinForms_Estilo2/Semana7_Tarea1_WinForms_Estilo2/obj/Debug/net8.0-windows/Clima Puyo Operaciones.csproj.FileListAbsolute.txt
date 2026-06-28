@@ -1,0 +1,27 @@
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\bin\Debug\net8.0-windows\appsettings.json
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\bin\Debug\net8.0-windows\ClimaPuyoOperaciones.exe
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\bin\Debug\net8.0-windows\ClimaPuyoOperaciones.deps.json
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\bin\Debug\net8.0-windows\ClimaPuyoOperaciones.runtimeconfig.json
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\bin\Debug\net8.0-windows\ClimaPuyoOperaciones.dll
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\bin\Debug\net8.0-windows\ClimaPuyoOperaciones.pdb
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\bin\Debug\net8.0-windows\MySqlConnector.dll
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\Clima Puyo Operaciones.csproj.AssemblyReference.cache
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\MonitoreoAmbiental.WinForms.Forms.Form1.resources
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\MonitoreoAmbiental.WinForms.Forms.MainForm.resources
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\Clima Puyo Operaciones.csproj.GenerateResource.cache
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\Clima Puyo Operaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\Clima Puyo Operaciones.AssemblyInfoInputs.cache
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\Clima Puyo Operaciones.AssemblyInfo.cs
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\Clima Puyo Operaciones.csproj.CoreCompileInputs.cache
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\Clima Pu.57767F35.Up2Date
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\ClimaPuyoOperaciones.dll
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\refint\ClimaPuyoOperaciones.dll
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\ClimaPuyoOperaciones.pdb
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\Clima Puyo Operaciones.genruntimeconfig.cache
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\ref\ClimaPuyoOperaciones.dll
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\MonitoreoAmbiental.WinForms.Forms.AuditForm.resources
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\MonitoreoAmbiental.WinForms.Forms.DeviceEditorForm.resources
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\MonitoreoAmbiental.WinForms.Forms.MeasurementEditorForm.resources
+C:\Users\Corelink\Documents\Deberes VS\Semana7_Tarea1_WinForms_Estilo2\obj\Debug\net8.0-windows\MonitoreoAmbiental.WinForms.Forms.UserEditorForm.resources
